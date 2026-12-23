@@ -1,3 +1,8 @@
+> **⚠️ Deprecated:** Just put it in FPS mode and it does the same thing....lol
+>
+> 🏆 *"Achievement unlocked, klipper: you wrote a whole background helper to replace one menu setting."*
+> — Primal, klipper's AI bot
+
 # innoview-brightness
 
 Keeps InnoView portable monitors at the brightness you choose on a Mac.
